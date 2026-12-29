@@ -2,7 +2,7 @@
 
 Official web application for **Quad Engineers**, built with **TypeScript** and **Vite**.
 
-- **Live Site:** [quadengineers.online](https://quadengineers.online)
+- **Live Site:** [quadengineers.online](https://quadengineers.online/)
 - **Location:** Prayagraj, India
 - **Contact:** [hrishabh@quadengineers.online](mailto:hrishabh@quadengineers.online)
 
@@ -15,6 +15,7 @@ Official web application for **Quad Engineers**, built with **TypeScript** and *
 - **Apex Placement Partners** — Career readiness, technical screening, and hiring connections for engineering talent.
 - **Flat Buddy** — Roommate matching, verified rental discovery, and shared-living tools for students and professionals.
 - **Itinerary Drop** — Instant, shareable trip plans and transit schedules tailored for travelers.
+- **Ink N Lens** — Editorial storytelling, visual essays, and creative media coverage.
 
 ## Tech Stack
 
