@@ -1,10 +1,20 @@
-# QUAD Engineers
+# Quad Engineers
 
-The official web application for **Quad Engineers**, built with **TypeScript** and **Vite**.
+Official web application for **Quad Engineers**, built with **TypeScript** and **Vite**.
 
-**Live Site:** [quadengineers.online](https://quadengineers.online)
+- **Live Site:** [quadengineers.online](https://quadengineers.online)
+- **Location:** Prayagraj, India
+- **Contact:** [hrishabh@quadengineers.online](mailto:hrishabh@quadengineers.online)
 
 ---
+
+## Products & Verticals
+
+- **Quad Techtronix** — Electronics, hardware validation, and embedded engineering solutions built for rapid prototyping.
+- **Apex Launchpad** — Guided startup and product-launch support to take early ideas from concept to market.
+- **Apex Placement Partners** — Career readiness, technical screening, and hiring connections for engineering talent.
+- **Flat Buddy** — Roommate matching, verified rental discovery, and shared-living tools for students and professionals.
+- **Itinerary Drop** — Instant, shareable trip plans and transit schedules tailored for travelers.
 
 ## Tech Stack
 
@@ -15,7 +25,7 @@ The official web application for **Quad Engineers**, built with **TypeScript** a
 ## Project Structure
 
 ```text
-QUAD-ENGINNERS/
+QUAD-ENGINEERS/
 ├── src/             # Application source code
 ├── index.html       # Entry HTML file
 ├── metadata.json    # App metadata configuration
@@ -31,8 +41,8 @@ QUAD-ENGINNERS/
 
 ```bash
 # 1. Clone the repository
-git clone [https://github.com/krhrishabh14/QUAD-ENGINNERS.git](https://github.com/krhrishabh14/QUAD-ENGINNERS.git)
-cd QUAD-ENGINNERS
+git clone [https://github.com/krhrishabh14/QUAD-ENGINEERS.git](https://github.com/krhrishabh14/QUAD-ENGINEERS.git)
+cd QUAD-ENGINEERS
 
 # 2. Install dependencies
 npm install
@@ -64,4 +74,3 @@ npm run build
 ## License
 
 © 2026 Quad Engineers. All Rights Reserved.
-
