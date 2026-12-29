@@ -4,10 +4,8 @@ import path from 'path';
 import { defineConfig } from 'vite';
 
 export default defineConfig(() => {
-  const base = process.env.VITE_BASE_PATH || '/';
-
   return {
-    base,
+    base: '/QUAD-ENGINEERS/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
