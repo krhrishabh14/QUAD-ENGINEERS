@@ -1,77 +1,46 @@
 # Quad Engineers
 
-Official web application for **Quad Engineers**, built with **TypeScript** and **Vite**.
+The website of Quad Engineers, a product studio in Prayagraj, India.
 
-- **Live Site:** [quadengineers.online](https://quadengineers.online/)
-- **Location:** Prayagraj, India
-- **Contact:** [hrishabh@quadengineers.online](mailto:hrishabh@quadengineers.online)
+**[quadengineers.online](https://quadengineers.online)** · [hrishabh@quadengineers.online](mailto:hrishabh@quadengineers.online)
 
----
+## Products
 
-## Products & Verticals
+| Product | What it is | Links |
+| --- | --- | --- |
+| Quad Techtronix | Semiconductor and electronics engineering | [Site](https://quadtechtronix.xyz) · [Code](https://github.com/krhrishabh14/QUAD-TECHTRONIX) |
+| Ink n Lens | Turns books and PDFs into narrated stories and quizzes | [Site](https://ink-n-lens.vercel.app) · [Code](https://github.com/krhrishabh14/INK-N-LENS) |
+| Apex Launchpad | Interview and resume practice for engineering students | [Site](https://apex-launchpad-alpha.vercel.app) · [Code](https://github.com/krhrishabh14/APEX-LAUNCHPAD) |
+| Apex Placement Partners | Career guidance, training and placement support | [Site](https://apex-placement-partners.vercel.app) · [Code](https://github.com/krhrishabh14/APEX-PLACEMENT-PARTNERS) |
+| Flat Mates | Shared expenses, chores and meals for flatmates | [Site](https://flatmaates.vercel.app) · [Code](https://github.com/krhrishabh14/FLATMAATES) |
+| Itinerary Drop | Group trip planning | [Site](https://itinerary-drop.vercel.app) · [Code](https://github.com/krhrishabh14/ITINERARY-DROP) |
 
-- **Quad Techtronix** — Electronics, hardware validation, and embedded engineering solutions built for rapid prototyping.
-- **Apex Launchpad** — Guided startup and product-launch support to take early ideas from concept to market.
-- **Apex Placement Partners** — Career readiness, technical screening, and hiring connections for engineering talent.
-- **Flat Buddy** — Roommate matching, verified rental discovery, and shared-living tools for students and professionals.
-- **Itinerary Drop** — Instant, shareable trip plans and transit schedules tailored for travelers.
-- **Ink N Lens** — Editorial storytelling, visual essays, and creative media coverage.
+## Tech stack
 
-## Tech Stack
+React 19, TypeScript, Tailwind CSS 4 and Vite, hosted on Vercel. Every push to `main` updates the live site.
 
-- **Language:** TypeScript (98.8%)
-- **Build Tool:** Vite (`vite.config.ts`)
-- **Configuration:** `tsconfig.json`, `package.json`, `metadata.json`, `.env.example`
+## Run it locally
 
-## Project Structure
-
-```text
-QUAD-ENGINEERS/
-├── src/             # Application source code
-├── index.html       # Entry HTML file
-├── metadata.json    # App metadata configuration
-├── package.json     # Dependencies and scripts
-├── tsconfig.json    # TypeScript configuration
-├── vite.config.ts   # Vite build configuration
-├── .env.example     # Environment variable template
-└── .gitignore
-
-```
-
-## Getting Started
+You need Node.js 22 or newer.
 
 ```bash
-# 1. Clone the repository
-git clone [https://github.com/krhrishabh14/QUAD-ENGINEERS.git](https://github.com/krhrishabh14/QUAD-ENGINEERS.git)
+git clone https://github.com/krhrishabh14/QUAD-ENGINEERS.git
 cd QUAD-ENGINEERS
-
-# 2. Install dependencies
 npm install
-
-# 3. Set up environment variables
-cp .env.example .env
-
-# 4. Run the development server
 npm run dev
-
 ```
 
-## Build for Production
+Then open http://localhost:3000/QUAD-ENGINEERS/. No API keys are needed.
 
-```bash
-npm run build
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Starts the development server |
+| `npm run build` | Builds the site into `dist/` |
+| `npm run preview` | Serves the built site |
+| `npm run lint` | Checks the TypeScript types |
 
-```
+## About
 
----
+Made by [Hrishabh Kumar](https://github.com/krhrishabh14).
 
-## Author
-
-**Hrishabh Kumar**
-
-* **GitHub:** [@krhrishabh14](https://github.com/krhrishabh14)
-* **LinkedIn:** linkedin.com/in/hrishabh-kumar-01b941282
-
-## License
-
-© 2026 Quad Engineers. All Rights Reserved.
+© 2026 Quad Engineers. All rights reserved.
