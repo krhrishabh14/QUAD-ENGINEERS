@@ -1,4 +1,5 @@
 import { FormEvent, useState } from "react";
+import quadEngineersLogo from "./assets/logos/quad-engineers.svg";
 import { VERTICALS, type Vertical } from "./data/verticals";
 
 const CONTACT_EMAIL = "hrishabh@quadengineers.online";
@@ -32,8 +33,12 @@ export default function App() {
     <div className="min-h-screen bg-neutral-950 text-neutral-100">
       <header className="sticky top-0 z-20 border-b border-neutral-800/80 bg-neutral-950/90 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-          <a href="#" className="text-sm font-semibold tracking-[0.18em] uppercase text-white">
-            Quad Engineers
+          <a
+            href="#"
+            className="flex items-center gap-2 text-sm font-semibold tracking-[0.18em] uppercase text-white"
+          >
+            <img src={quadEngineersLogo} alt="" className="h-11 w-11 shrink-0" />
+            <span className="sr-only sm:not-sr-only">Quad Engineers</span>
           </a>
           <nav className="flex items-center gap-6 text-sm text-neutral-400">
             <a href="#products" className="hover:text-white transition">
@@ -106,7 +111,8 @@ export default function App() {
                       {vertical.status}
                     </span>
                   </div>
-                  <h3 className="mt-4 text-lg font-semibold text-white group-hover:text-amber-200 transition">
+                  <img src={vertical.logo} alt="" className="-ml-2 mt-4 h-20 w-20" />
+                  <h3 className="mt-3 text-lg font-semibold text-white group-hover:text-amber-200 transition">
                     {vertical.name}
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-neutral-400">
@@ -203,8 +209,11 @@ export default function App() {
 
       <footer className="mt-16 border-t border-neutral-800 py-8 text-sm text-neutral-400">
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-6 sm:flex-row sm:items-center sm:justify-between">
-          <div>
-            <span className="font-medium text-neutral-200">Quad Engineers</span> · Prayagraj, India
+          <div className="flex items-center gap-2">
+            <img src={quadEngineersLogo} alt="" className="h-10 w-10 shrink-0" />
+            <span>
+              <span className="font-medium text-neutral-200">Quad Engineers</span> · Prayagraj, India
+            </span>
           </div>
           <div className="flex flex-wrap items-center gap-5">
             <a href="mailto:hrishabh@quadengineers.online" className="hover:text-white">
