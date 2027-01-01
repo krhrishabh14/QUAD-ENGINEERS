@@ -1,14 +1,24 @@
 import { FormEvent, useState } from "react";
 import { VERTICALS, type Vertical } from "./data/verticals";
 
+const CONTACT_EMAIL = "hrishabh@quadengineers.online";
+
 export default function App() {
   const [selectedVertical, setSelectedVertical] = useState<string>("Quad Techtronix");
   const [email, setEmail] = useState<string>("");
   const [submitted, setSubmitted] = useState<boolean>(false);
 
+  // Stopgap until signups are stored: the visitor sends the request from their own email app.
+  const waitlistMailto = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
+    `Early access: ${selectedVertical}`,
+  )}&body=${encodeURIComponent(
+    `Please add me to the early access list for ${selectedVertical}.\r\n\r\nMy email: ${email.trim()}`,
+  )}`;
+
   const handleWaitlistSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (!email.trim()) return;
+    window.location.href = waitlistMailto;
     setSubmitted(true);
   };
 
@@ -122,7 +132,7 @@ export default function App() {
               <p className="text-xs uppercase tracking-[0.2em] text-amber-400">Early Access</p>
               <h2 className="mt-2 text-2xl font-semibold text-white">Get notified at launch</h2>
               <p className="mt-2 text-sm leading-relaxed text-neutral-400">
-                Pick a vertical and leave your email. For partnerships or direct inquiries, write to{" "}
+                Pick a vertical, enter your email, and send us the message we prepare for you. For partnerships or direct inquiries, write to{" "}
                 <a
                   href="mailto:hrishabh@quadengineers.online"
                   className="text-neutral-200 underline decoration-neutral-600 hover:text-amber-300"
@@ -135,8 +145,12 @@ export default function App() {
 
             {submitted ? (
               <div className="rounded-xl border border-emerald-500/40 bg-emerald-500/10 p-5 text-sm text-emerald-200">
-                You’re on the list for <strong>{selectedVertical}</strong> ({email}). We’ll reach out
-                around 01/01/27.
+                <strong>One more step:</strong> press send in your email app to join the list for{" "}
+                <strong>{selectedVertical}</strong>. Nothing opened?{" "}
+                <a href={waitlistMailto} className="underline hover:text-white">
+                  Try again
+                </a>{" "}
+                or write to {CONTACT_EMAIL}.
               </div>
             ) : (
               <form onSubmit={handleWaitlistSubmit} className="flex flex-col gap-3 sm:flex-row">
