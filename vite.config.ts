@@ -5,7 +5,8 @@ import { defineConfig } from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/QUAD-ENGINEERS/',
+    // Vercel serves the site from the domain root; GitHub Pages serves it from /QUAD-ENGINEERS/.
+    base: process.env.VERCEL ? '/' : '/QUAD-ENGINEERS/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
