@@ -93,11 +93,9 @@ export default function App() {
 
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {VERTICALS.map((vertical) => (
-              <button
+              <div
                 key={vertical.id}
-                type="button"
-                onClick={() => openWaitlistFor(vertical)}
-                className="group flex flex-col justify-between rounded-2xl border border-neutral-800 bg-neutral-900/50 p-6 text-left transition hover:-translate-y-0.5 hover:border-amber-400/60 hover:bg-neutral-900"
+                className="group relative flex flex-col justify-between rounded-2xl border border-neutral-800 bg-neutral-900/50 p-6 text-left transition hover:-translate-y-0.5 hover:border-amber-400/60 hover:bg-neutral-900"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2">
@@ -115,10 +113,27 @@ export default function App() {
                     {vertical.summary}
                   </p>
                 </div>
-                <span className="mt-6 inline-flex items-center text-xs font-medium text-neutral-300 group-hover:text-amber-300">
-                  Request access →
-                </span>
-              </button>
+                <div className="mt-4 flex items-center justify-between gap-4 text-xs font-medium">
+                  {/* The button's ::after covers the card, so clicking anywhere else still requests access. */}
+                  <button
+                    type="button"
+                    onClick={() => openWaitlistFor(vertical)}
+                    aria-label={`Request access to ${vertical.name}`}
+                    className="cursor-pointer py-2 text-neutral-300 group-hover:text-amber-300 after:absolute after:inset-0 after:rounded-2xl focus-visible:outline-none focus-visible:after:outline-2 focus-visible:after:outline-amber-400"
+                  >
+                    Request access →
+                  </button>
+                  <a
+                    href={vertical.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label={`Visit the ${vertical.name} site`}
+                    className="relative z-10 py-2 text-neutral-200 underline decoration-neutral-600 underline-offset-4 hover:text-amber-300"
+                  >
+                    Visit site
+                  </a>
+                </div>
+              </div>
             ))}
           </div>
         </section>
