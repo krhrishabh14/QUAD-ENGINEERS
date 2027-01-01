@@ -58,7 +58,7 @@ export default function App() {
             Now live · Prayagraj, India
           </p>
           <h1 className="mt-6 max-w-3xl text-4xl font-semibold tracking-tight text-white sm:text-6xl">
-            Engineering, launch, talent, housing, travel, and media—under one roof.
+            Semiconductors, careers, shared living, travel, and reading—under one roof.
           </h1>
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-neutral-400 sm:text-lg">
             Quad Engineers is now live. Explore our six focused verticals, or request early access

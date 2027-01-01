@@ -10,33 +10,33 @@ export const VERTICALS: Vertical[] = [
   {
     id: "techtronix",
     name: "Quad Techtronix",
-    category: "Hardware & Embedded",
+    category: "Semiconductors & Electronics",
     summary:
-      "Electronics, hardware validation, and embedded engineering solutions built for rapid prototyping.",
+      "Semiconductor and electronics engineering, with guides and tools for India's Semicon 2.0 program.",
     status: "Now live",
   },
   {
     id: "launchpad",
     name: "Apex Launchpad",
-    category: "Ventures",
+    category: "Interview Prep",
     summary:
-      "Guided startup and product-launch support to take early ideas from concept to market.",
-    status: "Now live",
+      "An Android app for interview and resume practice, built for engineering students from tier 2, 3 and 4 colleges.",
+    status: "Waitlist",
   },
   {
     id: "placements",
     name: "Apex Placement Partners",
-    category: "Talent",
+    category: "Careers",
     summary:
-      "Career readiness, technical screening, and hiring connections for engineering talent.",
+      "Career guidance, training, and placement support for students, from Class 10 to Master's.",
     status: "Waitlist",
   },
   {
-    id: "flat-buddy",
-    name: "Flat Buddy",
+    id: "flat-mates",
+    name: "Flat Mates",
     category: "Shared Living",
     summary:
-      "Roommate matching, verified rental discovery, and shared-living tools for students and professionals.",
+      "An Android app for shared flats: split expenses, track bills and chores, and plan meals together.",
     status: "Waitlist",
   },
   {
@@ -44,15 +44,15 @@ export const VERTICALS: Vertical[] = [
     name: "Itinerary Drop",
     category: "Travel",
     summary:
-      "Instant, shareable trip plans and transit schedules tailored for travelers.",
+      "An Android app for planning group trips: day-by-day schedules, polls, budgets, and PDF export.",
     status: "Waitlist",
   },
   {
     id: "ink-n-lens",
-    name: "Ink N Lens",
-    category: "Editorial & Media",
+    name: "Ink n Lens",
+    category: "Reading & Learning",
     summary:
-      "Editorial storytelling, visual essays, and creative media coverage.",
+      "Turns books, PDFs, and notes into narrated stories and quizzes, in 23 Indian languages.",
     status: "Now live",
   },
 ];
