@@ -55,14 +55,14 @@ export default function App() {
       <main className="mx-auto max-w-6xl px-6">
         <section className="border-b border-neutral-800 py-20 sm:py-24">
           <p className="inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-3.5 py-1 text-xs font-medium tracking-wide text-amber-300">
-            Set to launch 01/01/27 · Prayagraj, India
+            Now live · Prayagraj, India
           </p>
           <h1 className="mt-6 max-w-3xl text-4xl font-semibold tracking-tight text-white sm:text-6xl">
             Engineering, launch, talent, housing, travel, and media—under one roof.
           </h1>
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-neutral-400 sm:text-lg">
-            Quad Engineers is preparing six focused verticals ahead of our January 1, 2027 rollout.
-            Explore what we’re building or request early access below.
+            Quad Engineers is now live. Explore our six focused verticals, or request early access
+            below.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a
@@ -130,7 +130,7 @@ export default function App() {
           <div className="grid gap-8 lg:grid-cols-2 lg:items-center">
             <div>
               <p className="text-xs uppercase tracking-[0.2em] text-amber-400">Early Access</p>
-              <h2 className="mt-2 text-2xl font-semibold text-white">Get notified at launch</h2>
+              <h2 className="mt-2 text-2xl font-semibold text-white">Request early access</h2>
               <p className="mt-2 text-sm leading-relaxed text-neutral-400">
                 Pick a vertical, enter your email, and send us the message we prepare for you. For partnerships or direct inquiries, write to{" "}
                 <a

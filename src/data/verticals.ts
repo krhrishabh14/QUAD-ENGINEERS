@@ -3,7 +3,7 @@ export interface Vertical {
   name: string;
   category: string;
   summary: string;
-  status: "Launching 01/01/27" | "Waitlist";
+  status: "Now live" | "Waitlist";
 }
 
 export const VERTICALS: Vertical[] = [
@@ -13,7 +13,7 @@ export const VERTICALS: Vertical[] = [
     category: "Hardware & Embedded",
     summary:
       "Electronics, hardware validation, and embedded engineering solutions built for rapid prototyping.",
-    status: "Launching 01/01/27",
+    status: "Now live",
   },
   {
     id: "launchpad",
@@ -21,7 +21,7 @@ export const VERTICALS: Vertical[] = [
     category: "Ventures",
     summary:
       "Guided startup and product-launch support to take early ideas from concept to market.",
-    status: "Launching 01/01/27",
+    status: "Now live",
   },
   {
     id: "placements",
@@ -53,6 +53,6 @@ export const VERTICALS: Vertical[] = [
     category: "Editorial & Media",
     summary:
       "Editorial storytelling, visual essays, and creative media coverage.",
-    status: "Launching 01/01/27",
+    status: "Now live",
   },
 ];
